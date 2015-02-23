@@ -3,9 +3,9 @@
 Lein-skummet is a Leiningen plugin for using [[http://clojure-android.info/skummet][Project Skummet]]. In order to use it add the following to your =project.clj=:
 
 #+BEGIN_SRC clojure
-:dependencies [[org.skummet/clojure "1.7.0-alpha5-r1"]]
+:dependencies [[org.skummet/clojure "x.y.z"]]
 :profiles {:default []}
-:plugins [[org.skummet/lein-skummet "0.2.0"]]
+:plugins [[org.skummet/lein-skummet "x.y.z"]]
 #+END_SRC clojure
 
 Latest versions:
