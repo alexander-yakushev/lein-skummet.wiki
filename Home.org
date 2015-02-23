@@ -36,4 +36,4 @@ Lein-skummet exposes three commands:
 
 : lein do skummet compile, skummet run
 
-You can also uncomment the code in [[https://github.com/alexander-yakushev/lein-skummet/blob/master/sample/src/sample/core.clj][core.clj]] to check how Skummet compiles core.async. Mind that it is a lengthy process and may take 1-2 minutes.
+You can also uncomment the commented code in [[https://github.com/alexander-yakushev/lein-skummet/blob/master/sample/src/sample/core.clj][core.clj]] to check how Skummet compiles core.async. Mind that it is a lengthy process and may take 1-2 minutes.
