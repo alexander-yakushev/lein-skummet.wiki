@@ -2,11 +2,11 @@
 
 Lein-skummet is a Leiningen plugin for using [[http://clojure-android.info/skummet][Project Skummet]]. In order to use it add the following to your =project.clj=:
 
-#+BEGIN_SRC
+#+BEGIN_SRC clojure
 :dependencies [[org.skummet/clojure "1.7.0-alpha5-r1"]]
 :profiles {:default []}
 :plugins [[org.skummet/lein-skummet "0.2.0"]]
-#+END_SRC
+#+END_SRC clojure
 
 Latest versions:
 
@@ -16,9 +16,9 @@ In the first line you change your Clojure dependency to the latest Skummet build
 
 There is one more option you can use: =:skummet-skip-vars=, which is followed by a list of Var names that shouldn't be lean-compiled. For example:
 
-#+BEGIN_SRC
+#+BEGIN_SRC clojure
 :skummet-skip-vars ["#'leantest.core/wont-be-lean"]
-#+END_SRC
+#+END_SRC clojure
 
 Lein-skummet exposes three commands:
 
