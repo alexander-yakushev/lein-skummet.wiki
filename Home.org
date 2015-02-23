@@ -1,0 +1,35 @@
+* Using lein-skummet
+
+Lein-skummet is a Leiningen plugin for using [[http://clojure-android.info/skummet][Project Skummet]]. In order to use it add the following to your =project.clj=:
+
+#+BEGIN_SRC
+:dependencies [[org.skummet/clojure "1.7.0-alpha5-r1"]]
+:profiles {:default []}
+:plugins [[org.skummet/lein-skummet "0.2.0"]]
+#+END_SRC
+
+Latest versions:
+
+
+
+In the first line you change your Clojure dependency to the latest Skummet build. Second line ensures you have no extra dependencies inherited from =:user= profile. Third line is required for project to use lein-skummet plugin.
+
+There is one more option you can use: =:skummet-skip-vars=, which is followed by a list of Var names that shouldn't be lean-compiled. For example:
+
+#+BEGIN_SRC
+:skummet-skip-vars ["#'leantest.core/wont-be-lean"]
+#+END_SRC
+
+Lein-skummet exposes three commands:
+
+- =lein skummet compile= --- lean-compiles the project.
+- =lein skummet run= --- runs the compiled project with Leiningen.
+- =lein skummet jar= --- builds an Uberjar which has everything needed for program to run with =java -jar program-STANDALONE.jar=.
+
+* Sample
+
+  You can find a sample project [[https://github.com/alexander-yakushev/lein-skummet/tree/master/sample][here]]. Just clone it together with lein-skummet, navigate to =sample/= directory and execute:
+
+: lein do skummet compile, skummet run
+
+You can also uncomment the code in [[https://github.com/alexander-yakushev/lein-skummet/blob/master/sample/src/sample/core.clj][core.clj]] to check how Skummet compiles core.async. Mind that it is a lengthy process and may take 1-2 minutes.
