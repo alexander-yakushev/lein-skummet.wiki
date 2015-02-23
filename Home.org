@@ -33,7 +33,7 @@ Lein-skummet exposes three commands:
 - =lein skummet run= --- runs the compiled project with Leiningen.
 - =lein skummet jar= --- builds an Uberjar which has everything needed for program to run with =java -jar program-STANDALONE.jar=.
 
-* Sample
+* Example
 
   You can find a sample project [[https://github.com/alexander-yakushev/lein-skummet/tree/master/sample][here]]. Just clone it together with lein-skummet, navigate to =sample/= directory and execute:
 
