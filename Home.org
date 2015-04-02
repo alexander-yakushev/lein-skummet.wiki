@@ -4,7 +4,7 @@ Lein-skummet is a Leiningen plugin for using [[http://clojure-android.info/skumm
 
 #+BEGIN_SRC clojure
 :dependencies [[org.skummet/clojure "x.y.z"]]
-:exclude [[org.clojure/clojure]]
+:exclusions [[org.clojure/clojure]]
 :profiles {:default []}
 :plugins [[org.skummet/lein-skummet "x.y.z"]]
 #+END_SRC clojure
