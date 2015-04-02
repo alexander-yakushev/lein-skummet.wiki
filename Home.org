@@ -4,6 +4,7 @@ Lein-skummet is a Leiningen plugin for using [[http://clojure-android.info/skumm
 
 #+BEGIN_SRC clojure
 :dependencies [[org.skummet/clojure "x.y.z"]]
+:exclude [[org.clojure/clojure]]
 :profiles {:default []}
 :plugins [[org.skummet/lein-skummet "x.y.z"]]
 #+END_SRC clojure
@@ -14,7 +15,7 @@ Latest versions:
 
 [[http://clojars.org/org.skummet/lein-skummet/][http://clojars.org/org.skummet/lein-skummet/latest-version.svg]]
 
-In the first line you change your Clojure dependency to the latest Skummet build. Second line ensures you have no extra dependencies inherited from =:user= profile. Third line is required for project to use lein-skummet plugin. You should also not forget to exclude =org.clojure/clojure= from every additional dependency you use:
+In the first line you change your Clojure dependency to the latest Skummet build. Second line excludes original Clojure dependency from all other dependencies that might bring it. Third line ensures you have no extra dependencies inherited from =:user= profile. Fourth line is required for project to use lein-skummet plugin. You should also not forget to exclude =org.clojure/clojure= from every additional dependency you use:
 
 #+BEGIN_SRC clojure
 :dependencies [[org.skummet/clojure "1.7.0-alpha5-r1"]
