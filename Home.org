@@ -15,12 +15,7 @@ Latest versions:
 
 [[http://clojars.org/org.skummet/lein-skummet/][http://clojars.org/org.skummet/lein-skummet/latest-version.svg]]
 
-In the first line you change your Clojure dependency to the latest Skummet build. Second line excludes original Clojure dependency from all other dependencies that might bring it. Third line ensures you have no extra dependencies inherited from =:user= profile. Fourth line is required for project to use lein-skummet plugin. You should also not forget to exclude =org.clojure/clojure= from every additional dependency you use:
-
-#+BEGIN_SRC clojure
-:dependencies [[org.skummet/clojure "1.7.0-alpha5-r1"]
-               [org.clojure/core.async "0.1.303.0-886421-alpha" :exclusions [org.clojure/clojure]]]
-#+END_SRC
+In the first line you change your Clojure dependency to the latest Skummet build. Second line excludes original Clojure dependency from all other dependencies that might bring it. Third line ensures you have no extra dependencies inherited from =:user= profile. Fourth line is required for project to use lein-skummet plugin. 
 
 There is one more option you can use: =:skummet-skip-vars=, which is followed by a list of Var names that shouldn't be lean-compiled. For example:
 
